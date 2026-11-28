@@ -11,6 +11,7 @@ st.set_page_config(
 # GAME DESIGN
 st.markdown("""
 
+
 <style>
 .stApp {
     background: #101827;

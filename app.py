@@ -10,16 +10,19 @@ st.set_page_config(
 
 # GAME DESIGN
 st.markdown("""
+
 <style>
 .stApp {
     background: #101827;
     color: #F1F5F9;
 }
+
+/* HEADINGS AND TEXT */
 h1, h2, h3, p, label {
     color: #F1F5F9 !important;
 }
 
-/* BUTTON DESIGN */
+/* BUTTONS */
 .stButton > button {
     background-color: #2563EB !important;
     color: #FFFFFF !important;
@@ -27,32 +30,37 @@ h1, h2, h3, p, label {
     border-radius: 10px;
     font-weight: bold;
     min-height: 46px;
-    transition: 0.2s ease;
+    opacity: 1 !important;
 }
 
-/* Make button text visible */
 .stButton > button p,
 .stButton > button span {
     color: #FFFFFF !important;
+    opacity: 1 !important;
 }
 
-/* Hover effect */
 .stButton > button:hover {
     background-color: #0891B2 !important;
     border-color: #67E8F9 !important;
-    color: #FFFFFF !important;
 }
 
-/* Selected radio answers */
+/* HINT AND SUCCESS MESSAGE BOXES */
+div[data-testid="stAlert"] {
+    background-color: #172B40 !important;
+    border: 1px solid #22D3EE !important;
+    border-radius: 12px !important;
+}
+
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] div {
+    color: #F1F5F9 !important;
+    opacity: 1 !important;
+}
+
+/* RADIO ANSWERS */
 .stRadio label {
     color: #FFFFFF !important;
-}
-.room-card {
-    background: #1D2B40;
-    padding: 20px;
-    border-radius: 14px;
-    border: 1px solid #344966;
-    margin-bottom: 15px;
 }
 </style>
 """, unsafe_allow_html=True)

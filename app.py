@@ -1,4 +1,4 @@
- 
+
 import streamlit as st
 
 # PAGE SETTINGS
@@ -43,6 +43,33 @@ h1, h2, h3, p, label {
 .stButton > button:hover {
     background-color: #0891B2 !important;
     border-color: #67E8F9 !important;
+}
+
+/* ALL MESSAGE BOXES */
+div[data-testid="stAlert"] {
+    background: #172B40 !important;
+    border: 1px solid #22D3EE !important;
+    border-radius: 12px !important;
+}
+
+/* REMOVE PALE INNER BACKGROUNDS */
+div[data-testid="stAlert"] > div {
+    background: #172B40 !important;
+    border-radius: 12px !important;
+}
+
+/* MESSAGE TEXT */
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] label {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* SUCCESS MESSAGE */
+div[data-testid="stAlert"]:has(svg[data-testid="stSuccessIcon"]) {
+    background: #15372F !important;
+    border: 1px solid #34D399 !important;
 }
 
 /* HINT AND SUCCESS MESSAGE BOXES */

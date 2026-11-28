@@ -18,10 +18,34 @@ st.markdown("""
 h1, h2, h3, p, label {
     color: #F1F5F9 !important;
 }
-.stButton button {
+
+/* BUTTON DESIGN */
+.stButton > button {
+    background-color: #2563EB !important;
+    color: #FFFFFF !important;
+    border: 1px solid #60A5FA !important;
     border-radius: 10px;
     font-weight: bold;
-    min-height: 42px;
+    min-height: 46px;
+    transition: 0.2s ease;
+}
+
+/* Make button text visible */
+.stButton > button p,
+.stButton > button span {
+    color: #FFFFFF !important;
+}
+
+/* Hover effect */
+.stButton > button:hover {
+    background-color: #0891B2 !important;
+    border-color: #67E8F9 !important;
+    color: #FFFFFF !important;
+}
+
+/* Selected radio answers */
+.stRadio label {
+    color: #FFFFFF !important;
 }
 .room-card {
     background: #1D2B40;

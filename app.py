@@ -311,6 +311,7 @@ elif not st.session_state.finished:
                     earned = max(0, earned - 50)
 
                 st.session_state.score += earned
+                st.session_state.room_scores[q["room"]] += earned
                 st.session_state.status = "correct"
                 st.rerun()
 
@@ -367,6 +368,24 @@ else:
         "FINAL SCORE",
         f'{st.session_state.score} / 1100'
     )
+        st.subheader("🏆 ROOM SCOREBOARD")
+
+        room_cols = st.columns(4)
+
+        room_names = [
+            "VARIABLE VAULT",
+            "OPERATOR LAB",
+            "OBJECT FACTORY",
+            "MASTER CODE"
+        ]
+
+        for col, room in zip(room_cols, room_names):
+            col.metric(
+                room,
+                st.session_state.room_scores[room]
+            )
+    room_total = sum(st.session_state.room_scores.values())
+    st.write("Room scores total:", room_total)
 
     percentage = st.session_state.score / 1100 * 100
 
